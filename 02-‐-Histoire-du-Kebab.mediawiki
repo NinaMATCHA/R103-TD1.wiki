@@ -21,28 +21,27 @@ Nurman n'ayant néanmoins pas inventé le pain ou le kebab, et les deux étant p
 
 ----
 ====meilleurs kebab döners de France.====
-#[https://www.kebab-frites.com/kebab/streaters-paris-20.html Streaters]
-#[https://www.kebab-frites.com/kebab/la-corne-dor-nancy.html La corne d'Or]
-#[https://www.kebab-frites.com/kebab/ezel-kebab-laneuveville-devant-nancy.html Ezel Kebab]
-#[https://www.kebab-frites.com/kebab/kebab-bosphore-bayeux.html Kebab Bosphore]
-#[https://www.kebab-frites.com/kebab/le-speedway-alencon.html Le Speedway]
+#agneau
+#mouton
+#veau
+#boeuf
+#dinde
+#poulet
 
 ====type de viande utilisé dans des kebabs====
 {| class ="wikitable" 
 style="margin:auto"
-! Type !! Est-ce que c'est bon?
+! Rang !! Nom
 |- 
-| agneau || oui 
+| 1 || [https://www.kebab-frites.com/kebab/streaters-paris-20.html Streaters] 
 |- 
-| mouton || oui 
+| 2 || [https://www.kebab-frites.com/kebab/la-corne-dor-nancy.html La corne d'Or] 
 |- 
-|veau || oui 
+| 3 || [https://www.kebab-frites.com/kebab/ezel-kebab-laneuveville-devant-nancy.html Ezel Kebab]
 |- 
-|boeuf || non 
+| 4 || [https://www.kebab-frites.com/kebab/kebab-bosphore-bayeux.html Kebab Bosphore]
 |- 
-|dinde || oui 
-|- 
-|poulet || oui 
+| 5 || [https://www.kebab-frites.com/kebab/le-speedway-alencon.html Le Speedway]
 |}
 
 ===Sources===
