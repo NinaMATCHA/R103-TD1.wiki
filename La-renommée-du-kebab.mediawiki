@@ -14,7 +14,7 @@ Tout ces points donnent au döner kebab une place bien méritée dans la fast fo
 ==== En France ====
 
 {| class="wikitable" style="margin:auto"
-|+ Caption text
+|+ Tableau du nombre de restaurants kebabs par 1000 habitants
 |-
 ! Ville !! Nombre de restaurants kebabs par 1000 habitants
 |-
