@@ -6,32 +6,36 @@
 
 #Il faut enfin savoir que aujourd'hui, les restaurants ont deux manières pour réaliser les '''döneur kebabs'''. En effet, certains restaurants préfèrent acheter leurs broches chez directement un grossiste alors que d'autres, préfèrent les réaliser eux-même. 
 
-[[File:doner-kebab.jpg|caption]]
-
 == La recette ultime du kebab selon Olivier Poels ==
 
 Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un kebab est la suivante :
 
-*500 grammes de viande d'agneau (épaule)
-----
-*Un oignon
-----
-*Une cuillère à café de paprika
-----
-*Une cuillère à café de mignonnette de poivre
-----
-*Dix centilitres d'huile d'olive
-----
-*Quelques feuilles de salade
-----
-*Une tomate coupée en roudelles
-----
-*Deux pains à kebab
-----
-*Quatre cuillères à soupe de crème fraîche épaisse
-----
-*Coriande hachée
-----
+{| class="wikitable" style="margin:auto"
+|+ Recette
+|-
+! ingrédients
+|-
+| 500 grammes de viande d'agneau (épaule)
+|-
+| Un oignon
+|-
+| Une cuillère à café de paprika
+|-
+| Une cuillère à café de mignonnette de poivre
+|-
+| Dix centilitres d'huile d'olive
+|-
+| Quelques feuilles de salade
+|-
+| Une tomate coupée en rondelles
+|-
+| Deux pains à kebab
+|-
+| Quatre cuillères à soupe de crème fraîche épaisse
+|-
+| Coriande hachée
+|}
+
 === Sources ===
 Voici les sources utilisées :
 
