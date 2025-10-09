@@ -1,12 +1,12 @@
 == Conception du döneur kebab ==
 
-#Historiquement et traditionnelement, l'agneau était la viande principalement utilisée pour les döneurs kebabs mais aux files des années, le '''boeuf''' ainsi que le '''poulet''' sont devenus populaire.
+#:Historiquement et traditionnelement, l'agneau était la viande principalement utilisée pour les döneurs kebabs mais aux files des années, le '''boeuf''' ainsi que le '''poulet''' sont devenus populaire.
 
-#Il faut enfin savoir que aujourd'hui, les restaurants ont deux manières pour réaliser les '''döneur kebabs'''. En effet, certains restaurants préfèrent acheter leurs broches chez directement un grossiste alors que d'autres, préfèrent les réaliser eux-même. 
+#:Il faut enfin savoir que aujourd'hui, les restaurants ont deux manières pour réaliser les '''döneur kebabs'''. En effet, certains restaurants préfèrent acheter leurs broches chez directement un grossiste alors que d'autres, préfèrent les réaliser eux-même. 
 
-#<s>Ceci n'est pas un texte barré</s>
+#:<s>Ceci n'est pas un texte barré</s>
 
-#<s style="color:red">Ceci est un texte en couleur (couleur kebab !)</s>
+#:<s style="color:red">Ceci est un texte en couleur (couleur kebab !)</s>
 
 == La recette ultime du kebab selon Olivier Poels ==
 
