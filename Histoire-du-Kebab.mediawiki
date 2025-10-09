@@ -39,13 +39,13 @@ style="margin:auto"
 |-dinde || oui 
 |- poulet || oui |}
 {| class="wikitable" style="margin:auto"
-! Header text !! Header text !! Header text
+! Header text !! Header text
 |-
-| Example || Example || Example
+| Example || Example
 |-
-| Example || Example || Example
+| Example || Example
 |-
-| Example || Example || Example
+| Example || Example
 |}
 ===Sources===
 *[https://www.facebook.com/jamygourmaud/videos/grec-ou-turc-aujourdhui-je-vous-explique-tout-sur-lorigine-du-kebab-remontons-le/353679497381543/ vidéo Facebook de Jamie de c'est pas sorcier]
