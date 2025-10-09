@@ -13,27 +13,27 @@ Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un 
 {| class="wikitable" style="margin:auto"
 |+ Recette
 |-
-! ingrédients
+! portion || ingrédients
 |-
-| 500 grammes de viande d'agneau (épaule)
+| 500 grammes || viande d'agneau (épaule)
 |-
-| Un oignon
+| 1 || oignon
 |-
-| Une cuillère à café de paprika
+| 1 || cuillère à café de paprika
 |-
-| Une cuillère à café de mignonnette de poivre
+| 1 || cuillère à café de mignonnette de poivre
 |-
-| Dix centilitres d'huile d'olive
+| 10 || centilitres d'huile d'olive
 |-
-| Quelques feuilles de salade
+| Quelques || feuilles de salade
 |-
-| Une tomate coupée en rondelles
+| 1 || tomate coupée en rondelles
 |-
-| Deux pains à kebab
+| 2 || pains à kebab
 |-
-| Quatre cuillères à soupe de crème fraîche épaisse
+| 4 || cuillères à soupe de crème fraîche épaisse
 |-
-| Coriande hachée
+| 1 || Coriande hachée
 |}
 
 === Sources ===
