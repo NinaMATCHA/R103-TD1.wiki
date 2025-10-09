@@ -1,5 +1,6 @@
 == Döner Kebab ==
 Le kebab est un met incroyable tant par son gout que son histoire dont nous voulons vous partager dans cette page.
+Nous avons donc écrit de quoi est-ce qu'il est composé, d'où le mot vient, l'histoire et la renommée des kebabs.
 
 === Liens vers les autres pages ===
 :[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Recette - Conception]
