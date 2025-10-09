@@ -6,7 +6,7 @@
 
 #<s>Ceci n'est pas un texte barré</s>
 
-#<pre style="color:red">Ceci est un texte en couleur (couleur kebab !)</pre>
+#<s style="color:red">Ceci est un texte en couleur (couleur kebab !)</s>
 
 == La recette ultime du kebab selon Olivier Poels ==
 
