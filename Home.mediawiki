@@ -2,8 +2,8 @@
 
 
 == Liens vers les autres pages ==
-[Page Home]
-[Lien Recette - Conception]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/Home Page Home]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Recette - Conception]
 [Lien Histoire]
 [Lien Renommée]
 
