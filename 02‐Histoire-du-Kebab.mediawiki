@@ -46,6 +46,13 @@ style="margin:auto"
 #dinde
 #poulet
 
+----
+
+=== Liens vers les autres pages ===
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/Home Page Home]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Recette - Conception]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/04%E2%80%90La-renomm%C3%A9e-du-kebab Lien Renommée]
+
 ==Sources==
 *[https://www.facebook.com/jamygourmaud/videos/grec-ou-turc-aujourdhui-je-vous-explique-tout-sur-lorigine-du-kebab-remontons-le/353679497381543/ vidéo Facebook de Jamie de c'est pas sorcier]
 *[https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
