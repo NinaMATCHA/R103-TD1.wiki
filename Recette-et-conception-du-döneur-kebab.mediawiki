@@ -6,6 +6,8 @@
 
 #<s>Ceci n'est pas un texte barré</s>
 
+#<pre style="color: red">Ceci est un texte en couleur (couleur kebab !)</pre>
+
 == La recette ultime du kebab selon Olivier Poels ==
 
 Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un kebab est la suivante :
