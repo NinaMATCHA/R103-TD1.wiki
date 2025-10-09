@@ -23,14 +23,6 @@ Nurman n'ayant néanmoins pas inventé le pain ou le kebab, et les deux étant p
 
 ----
 ==== Meilleurs kebab döners de France. ====
-#agneau
-#mouton
-#veau
-#boeuf
-#dinde
-#poulet
-
-==== Type de viande utilisé dans des kebabs====
 {| class ="wikitable" 
 style="margin:auto"
 ! Rang !! Nom
@@ -45,6 +37,14 @@ style="margin:auto"
 |- 
 | 5 || [https://www.kebab-frites.com/kebab/le-speedway-alencon.html Le Speedway]
 |}
+
+==== Type de viande utilisé dans des kebabs====
+#agneau
+#mouton
+#veau
+#boeuf
+#dinde
+#poulet
 
 ==Sources==
 *[https://www.facebook.com/jamygourmaud/videos/grec-ou-turc-aujourdhui-je-vous-explique-tout-sur-lorigine-du-kebab-remontons-le/353679497381543/ vidéo Facebook de Jamie de c'est pas sorcier]
