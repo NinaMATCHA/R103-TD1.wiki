@@ -14,4 +14,6 @@ L'origine du '''döner kebab''' est très disputée. En effet, de nombreux pays 
 [https://gral-gie.com/recette/doner-kebab/ Gral-gie]
 [https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
 
-il faut faire du gras, de l'italique, des listes numérotés, à puces
+il faut faire du gras, de l'italique, des listes numérotés, à puces. Lien externes, internes, des images
+Un sujet sous Wikimedia
+Un sujet sous Markdown
