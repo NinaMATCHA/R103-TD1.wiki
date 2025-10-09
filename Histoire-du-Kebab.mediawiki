@@ -30,14 +30,19 @@ Nurman n'ayant néanmoins pas inventé le pain ou le kebab, et les deux étant p
 ====type de viande utilisé dans des kebabs====
 {| class ="wikitable" 
 style="margin:auto"
-!type !! est-ce que c'est bon?
+! Type !! Est-ce que c'est bon?
 |- 
-|agneau || oui 
-|- mouton || oui 
-|- veau || oui 
-|- boeuf || non 
-|-dinde || oui 
-|- poulet || oui |}
+| agneau || oui 
+|- 
+| mouton || oui 
+|- 
+|veau || oui 
+|- 
+|boeuf || non 
+|- 
+|dinde || oui 
+|- 
+|poulet || oui |}
 {| class="wikitable" style="margin:auto"
 ! Header text !! Header text
 |-
