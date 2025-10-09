@@ -1,4 +1,4 @@
 == Sujet choisit : L'histoire du Kebab ==
 
 === Commencement ===
-Le kebab est originaire de ''Turquie''
+Le '''kebab''' est originaire de ''Turquie''
