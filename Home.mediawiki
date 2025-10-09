@@ -3,18 +3,28 @@
 === Commencement ===
 L'origine du '''döner kebab''' est très disputée. En effet, de nombreux pays où le plat est devenu populaire 
 
-<!--Je reste sur l'histoire-->
-==== composition ====
-#Pain
-#Salade
-#kebab
-#Sauce au choix
 
+== La recette ultime du kebab selon Olivier Poels ==
+Selon '''Olivier Poels''', la recette parfaite pour réaliser un kebab est la suivante :
+
+*500 grammes de viande d'agneau (épaule)
+
+*Un oignon
+
+*Une cuillère à café de paprika
+
+*Une cuillère à café de mignonnette de poivre
+
+*Dix centilitres d'huile d'olive
+
+*Quelques feuilles de salade
+
+*Une tomate coupée en roudelles
+
+*Deux pains à kebab
+
+*Quatre cuillères à soupe de crème fraîche épaisse
+
+*Coriande hachée
 
 === Sources ===
-[https://gral-gie.com/recette/doner-kebab/ Gral-gie]
-[https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
-
-il faut faire du gras, de l'italique, des listes numérotés, à puces. Lien externes, internes, des images, première page présentation, un sommaire, un pied de page
-Un sujet sous Wikimedia - 1 page par personne (donc 3)
-Un sujet sous Markdown- 1 page par personne (donc 3)
