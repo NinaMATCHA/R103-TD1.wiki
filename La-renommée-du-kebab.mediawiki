@@ -13,6 +13,8 @@ Tout ces points donnent au döner kebab une place bien méritée dans la fast fo
 
 ==== En France ====
 
+<blockquote>La France consomme entre 300 et 360 millions de kebabs par an, plaçant ce plat au 3ème rang des préférences alimentaires nationales. Cette consommation massive représente environ 1 million de kebabs vendus quotidiennement dans l'Hexagone.</blockquote>
+
 {| class="wikitable" style="margin:auto"
 |+ Tableau du nombre de restaurants kebabs par 1000 habitants
 |-
