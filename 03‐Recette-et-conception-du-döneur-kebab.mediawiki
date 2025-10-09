@@ -46,6 +46,11 @@ Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un 
 | 1 || Coriande hachée
 |}
 
+=== Liens vers les autres pages ===
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/Home Page Home]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/03%E2%80%90Recette-et-conception-du-d%C3%B6neur-kebab Lien Histoire]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/04%E2%80%90La-renomm%C3%A9e-du-kebab Lien Renommée]
+
 == Sources ==
 *[https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
 
