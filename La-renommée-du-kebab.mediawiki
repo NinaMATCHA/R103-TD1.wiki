@@ -3,6 +3,13 @@
 
 == Ou est-ce qu'on mange le plus de döner kebab ? ==
 
+==== L'Allemagne ====
 Reconnu et mangé dans le monde entier, le döner kebab reste quand même bien plus populaire dans l'endroit où il a été "créé" en Europe : '''L'Allemagne'''. En effet, on peut y retrouver des restaurants proposant du kebab dans toutes les villes, mais aussi que l'on trouve '''un kebab''' tout les '''deux milles habitants'''.
 ::''*Il est difficile de parler de son origine comme expliqué sur la page de [https://github.com/NinaMATCHA/R103-TD1/wiki/Histoire-du-Kebab l'histoire du kebab].''
+
+==== Autres pays Europpéens ====
+Evidemment, beaucoup d'autres pays Europpéens en consomment activement, notamment : 
+*La France
+*Le Royaume-Uni
+*La Pologne
 
