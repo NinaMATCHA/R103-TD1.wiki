@@ -3,7 +3,15 @@
 === Commencement ===
 L'origine du '''döner kebab''' est très disputée. En effet, de nombreux pays où le plat est devenu populaire 
 
+==== composition ====
+#Pain
+#Salade
+#kebab
+#Sauce au choix
+
 
 === Sources ===
 [https://gral-gie.com/recette/doner-kebab/ Gral-gie]
 [https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
+
+il faut faire du gras, de l'italique, des listes numérotés, à puces
