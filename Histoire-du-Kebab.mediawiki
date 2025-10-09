@@ -38,7 +38,17 @@ style="margin:auto"
 |- boeuf || non 
 |-dinde || oui 
 |- poulet || oui |}
-
+{| class="wikitable" style="margin:auto"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
 ===Sources===
 *[https://www.facebook.com/jamygourmaud/videos/grec-ou-turc-aujourdhui-je-vous-explique-tout-sur-lorigine-du-kebab-remontons-le/353679497381543/ vidéo Facebook de Jamie de c'est pas sorcier]
 *[https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
