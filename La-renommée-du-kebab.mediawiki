@@ -12,7 +12,7 @@ Tout ces points donnent au döner kebab une place bien méritée dans la fast fo
 === L'Europe ===
 
 ==== L'Allemagne ====
-Reconnu et mangé dans le monde entier, le ''döner kebab'' reste quand même bien plus populaire dans l'endroit où il a été ''"créé"'' en Europe : '''L'Allemagne'''. En effet, on peut y retrouver des restaurants proposant ce met dans toutes les villes, mais aussi que l'on trouve '''un kebab''' tout les '''deux milles habitants'''. Il est dit que ce sont les plus gros consommateurs de döner kebab au monde.
+Reconnu et mangé dans le monde entier, le ''döner kebab'' reste quand même bien plus populaire dans l'endroit où il a été ''"créé"'' en Europe : '''L'Allemagne'''. En effet, on peut y retrouver des restaurants proposant ce met dans toutes les villes, mais aussi que l'on trouve '''un kebab''' tout les '''deux milles habitants'''. Il est dit que ce sont les plus gros consommateurs de döner kebab au monde, que l'on peut démontrer par enxemple avec des nombres : dans le pays, il y a '''18 000''' enseignes et '''60 000''' emplois.
 ::''*Il est difficile de parler de son origine comme expliqué sur la page de [https://github.com/NinaMATCHA/R103-TD1/wiki/Histoire-du-Kebab l'histoire du kebab].''
 
 ==== Autres pays Européens ====
@@ -24,7 +24,7 @@ Evidemment, beaucoup d'autres pays Européens en '''consomment activement''', no
 === En dehors de l'Europe ===
 
 Le döner kebab est aussi mangé en dehors de l'Europe. '''La Turquie''', qui est située entre l'Europe et l'Asie, fait bien évidemment partie des pays qui consomment le plus de kebab.
-Mais ce ne sont pas les seuls, on en retrouve aussi au '''Canada''' et aussi en 
+Mais ce ne sont pas les seuls, on en retrouve aussi au '''Canada''' et aussi en '''Australie'''.
 
 ----
 ==== Si on vous a donné faim ====
@@ -33,5 +33,5 @@ Voici une [https://www.prosaveurs.com/fast-food-en-france.html carte interactive
 
 == Sources ==
 
-[https://www.prosaveurs.com/blog/tendances/doner-kebab-roi-de-la-street-food.html?srsltid=AfmBOop6merxtfo7Ddfe7Yq05_0WhNAR2xbuC0OT1htpyRWhlVV5FMhF ProSaveurs-Le kebab, le roi de la street Food]
-[https://www.20minutes.fr/economie/consommation/4032472-20230415-hausse-prix-kebab-tente-mue-pleine-crise-pouvoir-achat Prix du Kebab]
+*:-[https://www.prosaveurs.com/blog/tendances/doner-kebab-roi-de-la-street-food.html?srsltid=AfmBOop6merxtfo7Ddfe7Yq05_0WhNAR2xbuC0OT1htpyRWhlVV5FMhF ProSaveurs-Le kebab, le roi de la street Food]
+*:-[https://www.20minutes.fr/economie/consommation/4032472-20230415-hausse-prix-kebab-tente-mue-pleine-crise-pouvoir-achat Prix du Kebab]
