@@ -39,8 +39,6 @@ style="margin:auto"
 |-dinde || oui 
 |- poulet || oui |}
 {| class="wikitable" style="margin:auto"
-|+ Caption text
-|-
 ! Header text !! Header text !! Header text
 |-
 | Example || Example || Example
