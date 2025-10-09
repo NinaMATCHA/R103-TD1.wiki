@@ -6,7 +6,7 @@
 
 #<s>Ceci n'est pas un texte barré</s>
 
-[[<img width="866" height="1390" alt="image" src="https://github.com/user-attachments/assets/1b6c7907-224a-4923-8321-07dde232000c" />]]
+[[<img width="866" height="800" alt="image" src="https://github.com/user-attachments/assets/1b6c7907-224a-4923-8321-07dde232000c" />]]
 
 == La recette ultime du kebab selon Olivier Poels ==
 
