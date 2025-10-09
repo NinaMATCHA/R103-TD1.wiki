@@ -7,10 +7,10 @@
 :[https://github.com/NinaMATCHA/R103-TD1/wiki/04%E2%80%90La-renomm%C3%A9e-du-kebab Lien Renommée]
 
 == Source ==
--[https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
+*
 
 ----
 Nous sommes trois élèves de l'IUT AMu qui aimons les kebabs.
-MATIC CHARBIT Nina
-CHAUD Ombeline
-FRANCOIS Ewan
+*MATIC CHARBIT Nina
+*CHAUD Ombeline
+*FRANCOIS Ewan
