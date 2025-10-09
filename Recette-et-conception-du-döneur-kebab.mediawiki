@@ -7,7 +7,7 @@
 
 [[File:doner-kebab.jpg|caption]]
 
-== La recette ultime du kebab selon Olivier Poels ==
+== <pre style="color: pink"> La recette ultime du kebab selon Olivier Poels </pre> ==
 
 Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un kebab est la suivante :
 
