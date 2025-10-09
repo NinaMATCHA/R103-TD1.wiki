@@ -9,6 +9,6 @@ c quoi un kebab + img
 
 #Celui-ci provient donc du mot turc '''''dönmek''''' qui signifie "'''tourner'''" en effet, pour créer le '''döneur kebab''', plusieurs piles de viande toute assaisonnée sont enfilées les une sur les autres sur une broche, elles sont ensuite cuites sur un gril verticale et tranchées finement lorsque celles-ci sont suffisament cuites.
 
-[https://github.com/NinaMATCHA/R103-TD1/wiki/La-renomm%C3%A9e-du-kebab Lien Recette]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/La-renomm%C3%A9e-du-kebab Lien Renommée]
 [https://github.com/NinaMATCHA/R103-TD1/wiki/Histoire-du-Kebab Lien Histoire]
-[Lien Renommée]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/Recette-et-conception-du-d%C3%B6neur-kebab Lien Recette]
