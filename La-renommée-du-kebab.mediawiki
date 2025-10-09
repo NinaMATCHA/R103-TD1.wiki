@@ -13,8 +13,9 @@ Tout ces points donnent au döner kebab une place bien méritée dans la fast fo
 
 ==== En France ====
 
-Il n'est pas sans dire que la France fait partie des gros consommateurs de kebabs :+1: 
-<blockquote> '''La France consomme entre 300 et 360 millions de kebabs par an, plaçant ce plat au 3ème rang des préférences alimentaires nationales. Cette consommation massive représente environ 1 million de kebabs vendus quotidiennement dans l'Hexagone.''' - '' ''</blockquote>
+Il n'est pas sans dire que la France fait partie des gros consommateurs de kebabs : 
+<blockquote> '''La France consomme entre 300 et 360 millions de kebabs par an, plaçant ce plat au 3ème rang des préférences alimentaires nationales. Cette consommation massive représente environ 1 million de kebabs vendus quotidiennement dans l'Hexagone.''' - ''modeledebusinessplan.com''</blockquote>
+D'après le même site, les français consomment 300 à 360 millions de kebabs par ans.
 
 {| class="wikitable" style="margin:auto"
 |+ Tableau du nombre de restaurants kebabs par 1000 habitants
