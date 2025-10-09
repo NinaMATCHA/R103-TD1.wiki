@@ -15,5 +15,5 @@ L'origine du '''döner kebab''' est très disputée. En effet, de nombreux pays 
 [https://www.nationalgeographic.fr/voyage/alimentation-la-curieuse-histoire-du-doner-kebab National Geographic]
 
 il faut faire du gras, de l'italique, des listes numérotés, à puces. Lien externes, internes, des images, première page présentation, un sommaire, un pied de page
-Un sujet sous Wikimedia
-Un sujet sous Markdown
+Un sujet sous Wikimedia - 1 page par personne (donc 3)
+Un sujet sous Markdown- 1 page par personne (donc 3)
