@@ -49,6 +49,11 @@ Mais ce ne sont pas les seuls, on en retrouve aussi au '''Canada''' et aussi en 
 Voici une [https://www.prosaveurs.com/fast-food-en-france.html carte interactive des fast food en France]
 ----
 
+=== Liens vers les autres pages ===
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/Home Page Home]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Recette - Conception]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/03%E2%80%90Recette-et-conception-du-d%C3%B6neur-kebab Lien Histoire]
+
 == Sources ==
 
 :-[https://www.topito.com/top-villes-francaises-kebab Top villes kebab]
