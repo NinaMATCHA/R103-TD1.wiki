@@ -13,6 +13,6 @@
 L'appellation du döner kebab change selon les régions de France.
 
 
-[https://github.com/NinaMATCHA/R103-TD1/wiki/La-renomm%C3%A9e-du-kebab Lien Renommée]
-[https://github.com/NinaMATCHA/R103-TD1/wiki/Histoire-du-Kebab Lien Histoire]
-[https://github.com/NinaMATCHA/R103-TD1/wiki/Recette-et-conception-du-d%C3%B6neur-kebab Lien Recette]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/04---La-renomm%C3%A9e-du-kebab Lien Renommée]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/02---Histoire-du-Kebab Lien Histoire]
+[https://github.com/NinaMATCHA/R103-TD1/wiki/03---Recette-et-conception-du-d%C3%B6neur-kebab Lien Recette]
