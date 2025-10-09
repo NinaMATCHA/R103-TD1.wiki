@@ -13,7 +13,7 @@ Selon le journaliste '''Olivier Poels''', la recette parfaite pour réaliser un 
 {| class="wikitable" style="margin:auto"
 |+ Recette
 |-
-! portion || ingrédients
+! ''portion'' || ''ingrédients''
 |-
 | 500 grammes || viande d'agneau (épaule)
 |-
