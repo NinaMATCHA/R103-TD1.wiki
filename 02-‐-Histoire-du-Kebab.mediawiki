@@ -20,7 +20,7 @@ Puis dans les années '''1960''' et '''1970''', une nouvelle évolution dans le 
 Nurman n'ayant néanmoins pas inventé le pain ou le kebab, et les deux étant présents depuis bien longtemps dans l'histoire culinaire de la Turquie et du Moyen-Orient, sa paternité sur la recette du sandwich döner kebab reste contestée.
 
 ----
-====meilleurs kebab döners de France.====
+==== Meilleurs kebab döners de France. ====
 #agneau
 #mouton
 #veau
@@ -28,7 +28,7 @@ Nurman n'ayant néanmoins pas inventé le pain ou le kebab, et les deux étant p
 #dinde
 #poulet
 
-====type de viande utilisé dans des kebabs====
+==== Type de viande utilisé dans des kebabs====
 {| class ="wikitable" 
 style="margin:auto"
 ! Rang !! Nom
