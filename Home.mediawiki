@@ -1,2 +1,2 @@
-<h1>Sujet choisit : Pourquoi vaut-il mieux étudier qu'aller travailler au kebab?<h1>
+== Sujet choisit : L'histoire du Kebab ==
 
