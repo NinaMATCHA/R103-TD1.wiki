@@ -6,7 +6,7 @@
 
 #<s>Ceci n'est pas un texte barré</s>
 
-[[<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/b0e1614b-1cb0-4be6-9335-6c8371f0b731" />]]
+[[<img width="300" height="400" alt="döneur-kebab" src="https://github.com/user-attachments/assets/b0e1614b-1cb0-4be6-9335-6c8371f0b731" />]]
 
 == La recette ultime du kebab selon Olivier Poels ==
 
