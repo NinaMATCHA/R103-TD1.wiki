@@ -51,8 +51,8 @@ Voici une [https://www.prosaveurs.com/fast-food-en-france.html carte interactive
 
 === Liens vers les autres pages ===
 :[https://github.com/NinaMATCHA/R103-TD1/wiki/Home Page Home]
-:[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Recette - Conception]
-:[https://github.com/NinaMATCHA/R103-TD1/wiki/03%E2%80%90Recette-et-conception-du-d%C3%B6neur-kebab Lien Histoire]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/02%E2%80%90Histoire-du-Kebab Lien Histoire]
+:[https://github.com/NinaMATCHA/R103-TD1/wiki/03%E2%80%90Recette-et-conception-du-d%C3%B6neur-kebab Lien Recette - Conception]
 
 == Sources ==
 
